@@ -5,7 +5,7 @@ Integra CRM, automatización y comunicaciones segmentadas para priorizar las opo
 
 *No estar priorizado no significa haber sido rechazado.*
 
-**Documentación completa:** [Notion]
+[Documentación completa en Notion](https://christian-calle.notion.site/SolarPulse-347eb5533c3f80218481ce95aaffb769?source=copy_link)
 
 ## El problema de negocio
 
