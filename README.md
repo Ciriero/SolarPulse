@@ -103,26 +103,6 @@ Crear un archivo `.env` a partir de `.env.example` y configurar `VITE_MAKE_WEBHO
 npm run dev
 ```
 
-La ejecución local permite visualizar el frontend. Para que el proceso de captación funcione de principio a fin, es necesario configurar los servicios externos y sus correspondientes integraciones.## Cómo ejecutarlo en local
-
-Requisitos: Node.js (versión compatible con Vite 8) y npm.
-
-**1. Instalar las dependencias:**
-
-```bash
-npm install
-```
-
-**2. Configurar las variables de entorno:**
-
-Crear un archivo `.env` a partir de `.env.example` y configurar `VITE_MAKE_WEBHOOK_URL` con la URL del webhook de Make.
-
-**3. Iniciar el servidor de desarrollo:**
-
-```bash
-npm run dev
-```
-
 La ejecución local permite visualizar el frontend. Para que el proceso de captación funcione de principio a fin, es necesario configurar los servicios externos y sus correspondientes integraciones.
 
 ## Estado y limitaciones
